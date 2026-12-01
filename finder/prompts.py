@@ -124,9 +124,9 @@ DEEP_VERSION = 5
 
 # Aktueller Stand souveräner ServiceNow-Betriebsoptionen (aus der SovRadar-Recherche, Stand 10/2026).
 # Wird der Tiefenanalyse mitgegeben, weil das Modellwissen hier veraltet sein kann.
-SN_CONTEXT = """Stand 10/2026 zu souveränen ServiceNow-Betriebsoptionen in Deutschland (verbindlich, geht eigenem Vorwissen vor):
+SN_CONTEXT = """Stand 01.12.2026 zu souveränen ServiceNow-Betriebsoptionen in Deutschland (verbindlich, geht eigenem Vorwissen vor):
 - ServiceNow-Standard-SaaS läuft in ServiceNow-eigenen Rechenzentren (u. a. Frankfurt); ServiceNow ist ein US-Unternehmen (CLOUD Act).
-- "Sovereign Partner Cloud": ServiceNow-Plattform von zertifizierten deutschen Partnern in deren deutschen Rechenzentren betrieben, inkl. Lizenz und Betrieb aus einer Hand: T-Systems (live seit 08.09.2026), noris network (zertifiziert seit 05.10.2026), STACKIT (Managed Service seit 2024); secunet angekündigt für voraussichtlich 2027 (Ziel VS-NfD).
+- "Sovereign Partner Cloud": ServiceNow-Plattform von zertifizierten deutschen Partnern in deren deutschen Rechenzentren betrieben, inkl. Lizenz und Betrieb aus einer Hand: T-Systems (live seit 08.09.2026), noris network (live seit 05.10.2026), STACKIT (ServiceNow on STACKIT seit 2024, von ServiceNow als Sovereign-Partner-Cloud-Anbieter genannt, im C5-Typ-2-Scope); secunet (über die secunet cloud) angekündigt für voraussichtlich 2027 (Ziel VS-NfD).
 - "ServiceNow Private Stack" (seit 30.04.2026): Self-Hosting, der Kunde bzw. sein IT-Dienstleister betreibt ServiceNow selbst im eigenen Rechenzentrum, mit Funktionseinschränkungen; damit ist Betrieb im Behörden-/Landesrechenzentrum grundsätzlich möglich.
 - VS-NfD: Laut BSI-Leitfaden ist VS-Verarbeitung in der Public Cloud derzeit nur als IaaS möglich, nicht als SaaS; für ServiceNow mit VS-NfD bleibt nur Private Stack auf einer zugelassenen Infrastruktur oder ein künftiges zugelassenes Partnerangebot.
 Folgerung: Eine Anforderung "Betrieb im eigenen/Landes-Rechenzentrum" oder "nur deutsche Rechenzentren" schließt ServiceNow NICHT aus, sondern verlangt Private Stack bzw. Sovereign Partner Cloud. Bewerte das als Hürde (Aufwand, Funktionsumfang), nicht als K.-o.-Kriterium."""
